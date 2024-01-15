@@ -10,6 +10,8 @@ Welcome to the Scoop-A-Dive wiki!
 [점프 투 장고 Wiki docs](https://wikidocs.net/73236)  
 [Book: 핸즈온 장고](https://product.kyobobook.co.kr/detail/S000202404727)
 
+[회원가입 및 로그인 기능 구현](https://velog.io/@dydgjs7878/%EC%9E%A5%EA%B3%A0-%EA%B8%B0%EC%B4%88-2%EC%A3%BC%EC%B0%A8-Django%EB%A5%BC-%ED%99%9C%EC%9A%A9%ED%95%9C-%EB%A1%9C%EA%B7%B8%EC%9D%B8-%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85-%ED%8E%98%EC%9D%B4%EC%A7%80-%EB%A7%8C%EB%93%A4%EA%B8%B0)
+
 
 #### Plans
 
