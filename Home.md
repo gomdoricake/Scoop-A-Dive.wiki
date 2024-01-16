@@ -14,6 +14,8 @@ Welcome to the Scoop-A-Dive wiki!
 
 [User Model 확장](https://wikidocs.net/111778)
 
+[Migration 오류](https://gbjeong96.tistory.com/22)
+
 #### Plans
 
 
