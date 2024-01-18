@@ -20,6 +20,14 @@ Welcome to the Scoop-A-Dive wiki!
 
 처음에 python startproject 를 통해 프로젝트를 만들고, 다음에 깃허브에서 클론 받아서 진행할 때는 python startproject로 진행하는 경우가 아니기 때문에 위와 같은 에러가 뜬다. 그래서 터미널에서 `python manage.py runserver`로 서버를 껐다 켰다 하기로 했음. 가상환경을 activate 하는 것을 잊지 말 것(venvs에서 activate 할 때 맥은 `source activate` 명령어를 통해야 함).
 
+## API
+
+[제주 다이빙샵 공공데이터]()
+
+디코딩된 api key를 인증키 value 에 넣어서 `curl -X 'GET' \
+  'https://api.odcloud.kr/api/15045337/v1/uddi:cf70399f-9d4b-41ed-840b-820f27aa9480?page=1&perPage=10&serviceKey='디코딩된 키' \
+  -H 'accept: */*'` 해주어야 한다. 
+
 #### Plans
 
 
