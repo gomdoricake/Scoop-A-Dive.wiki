@@ -27,6 +27,7 @@ Welcome to the Scoop-A-Dive wiki!
 인코딩된 api key를 인증키 value 에 넣어서 `curl -X 'GET' \
   'https://api.odcloud.kr/api/15045337/v1/uddi:cf70399f-9d4b-41ed-840b-820f27aa9480?page=1&perPage=10&serviceKey='인코딩된 키' \
   -H 'accept: */*'` 해주어야 한다. 
+코드에서 serviceKey 를 삽입하는 곳에는 인코딩된 키를 넣어주어야 한다. 
 
 #### Plans
 
