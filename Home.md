@@ -29,6 +29,7 @@ Welcome to the Scoop-A-Dive wiki!
   -H 'accept: */*'` 해주어야 한다. 
 코드에서 serviceKey 를 삽입하는 곳에는 인코딩된 키를 넣어주어야 한다. 
 
+-> XML 형식이 아닌 JSON 형식으로 데이터를 가져올 것임. 
 #### Plans
 
 
