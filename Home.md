@@ -24,8 +24,8 @@ Welcome to the Scoop-A-Dive wiki!
 
 [제주 다이빙샵 공공데이터](https://www.data.go.kr/tcs/dss/selectFileDataDetailView.do?publicDataPk=15045337#/API%20%EB%AA%A9%EB%A1%9D/getuddi%3Acf70399f-9d4b-41ed-840b-820f27aa9480)
 
-디코딩된 api key를 인증키 value 에 넣어서 `curl -X 'GET' \
-  'https://api.odcloud.kr/api/15045337/v1/uddi:cf70399f-9d4b-41ed-840b-820f27aa9480?page=1&perPage=10&serviceKey='디코딩된 키' \
+인코딩된 api key를 인증키 value 에 넣어서 `curl -X 'GET' \
+  'https://api.odcloud.kr/api/15045337/v1/uddi:cf70399f-9d4b-41ed-840b-820f27aa9480?page=1&perPage=10&serviceKey='인코딩된 키' \
   -H 'accept: */*'` 해주어야 한다. 
 
 #### Plans
