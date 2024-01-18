@@ -30,6 +30,9 @@ Welcome to the Scoop-A-Dive wiki!
 코드에서 serviceKey 를 삽입하는 곳에는 인코딩된 키를 넣어주어야 한다. 
 
 -> XML 형식이 아닌 JSON 형식으로 데이터를 가져올 것임. 
+
+[SERVICE KEY IS NOT REGISTERED ERROR](https://ohonghonghong.tistory.com/entry/%EA%B3%B5%EA%B3%B5%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B6%84%EC%84%9D-%EA%B3%B5%EA%B3%B5%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B6%84%EC%84%9D-%EC%97%90%EB%9F%AC-%ED%95%B4%EA%B2%B0-api-%ED%98%B8%EC%B6%9C%EC%97%90%EB%9F%AC-%ED%95%B4%EA%B2%B0)
+인코딩, 디코딩 다 해봐도 안됨(대학 전공 API 가져올 때).
 #### Plans
 
 
