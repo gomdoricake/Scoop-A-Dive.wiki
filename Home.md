@@ -16,6 +16,8 @@ Welcome to the Scoop-A-Dive wiki!
 
 [Migration 오류](https://gbjeong96.tistory.com/22)
 
+[Startapp이나 Startproject로 시작하지 않는 프로젝트에 대한 오류](https://eunchankim-dev.tistory.com/35)
+
 #### Plans
 
 
