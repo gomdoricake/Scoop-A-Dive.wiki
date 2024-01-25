@@ -39,3 +39,7 @@ Welcome to the Scoop-A-Dive wiki!
 ## Branches
 
 * develop-frame 브랜치에 웹사이트의 틀을 만들어 두었으며, [위키독스](https://wikidocs.net/91425)를 참고하였다. 
+
+## 개인 정보 보호
+
+* API key(openAPI), 회원 정보, 회원가입 및 비밀번호 등은 어떻게 보호할 것인가?
