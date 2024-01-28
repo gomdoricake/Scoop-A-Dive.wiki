@@ -42,4 +42,6 @@ Welcome to the Scoop-A-Dive wiki!
 
 ## 개인 정보 보호
 
+* SSL Cerbot 
+[Certbot 설치, 사용법 (Ubuntu)](https://velog.io/@juhyeon1114/certbot-%EC%84%A4%EC%B9%98-%EC%82%AC%EC%9A%A9%EB%B2%95-ubuntu)
 * API key(openAPI), 회원 정보, 회원가입 및 비밀번호 등은 어떻게 보호할 것인가?
