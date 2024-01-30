@@ -35,8 +35,15 @@ Welcome to the Scoop-A-Dive wiki!
 인코딩, 디코딩 다 해봐도 안됨(대학 전공 API 가져올 때).
 #### Plans
 
-* Server
+#### Server
 
+* Gunicorn 실행
+
+gunicorn —bind unix:/tmp/gunicorn.sock scoopadive.wsgi:application
+
+
+* 백그라운드에서 실행 (gunicorn -bind ... 명령어를 치지 않아도...) 
+ 
 nohup python manage.py runserver --insecure 0.0.0.0:8000 &
 
 -> no hang up: 종료하지마라, 
