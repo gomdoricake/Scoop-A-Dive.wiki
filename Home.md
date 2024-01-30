@@ -35,6 +35,22 @@ Welcome to the Scoop-A-Dive wiki!
 인코딩, 디코딩 다 해봐도 안됨(대학 전공 API 가져올 때).
 #### Plans
 
+* Server
+
+nohup python manage.py runserver --insecure 0.0.0.0:8000 &
+
+-> no hang up: 종료하지마라, 
+-> --insecure: DEBUG 모드가 false기 때문에 css, media 파일이 동작하도록 하기 위해 secure로 실행
+-> &: 백그라운드로 실행
+
+
+
+
+ps -ef   # 실행중인 프로그램 조회
+kill -9 PID   # PID에 프로세스 아이디 입력하여 종료
+
+
+
 
 ## Branches
 
