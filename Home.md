@@ -57,6 +57,14 @@ ps -ef   # 실행중인 프로그램 조회
 kill -9 PID   # PID에 프로세스 아이디 입력하여 종료
 
 
+### Media and Static
+
+MEDIA_ROOT = '/home/ubuntu/...' 경로 잘 맞춰주기. 
+STATIC_ROOT 도 마찬가지. 
+
+template 에서 enctype="multipart/form-data" 꼭 잘 써주고, 
+views.py 에서 request.FILE['images'] 로 잘 가져오기. 
+
 
 
 ## Branches
