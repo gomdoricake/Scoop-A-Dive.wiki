@@ -15,7 +15,6 @@ newStudentKisu 변수를 해당 연도의 신입생 기수로 값을 넣을 것.
 
 #### Materials
 
-
 [점프 투 장고 Wiki docs](https://wikidocs.net/73236)  
 [Book: 핸즈온 장고](https://product.kyobobook.co.kr/detail/S000202404727)
 
@@ -60,12 +59,13 @@ nohup python manage.py runserver --insecure 0.0.0.0:8000 &
 -> --insecure: DEBUG 모드가 false기 때문에 css, media 파일이 동작하도록 하기 위해 secure로 실행
 -> &: 백그라운드로 실행
 
-
+즉,`nohup gunicorn —bind unix:/tmp/gunicorn.sock scoopadive.wsgi:application`을 해줘야 매번 gunicorn --bind ... 를 하지 않아도 백그라운드에서 gunicorn 이 실행됨.
 
 
 ps -ef   # 실행중인 프로그램 조회
 kill -9 PID   # PID에 프로세스 아이디 입력하여 종료
 
+서버에서 코드 고쳤을 때, `sudo systemctl restart mysite.service` 
 
 ### Media and Static
 
@@ -74,6 +74,9 @@ STATIC_ROOT 도 마찬가지.
 
 template 에서 enctype="multipart/form-data" 꼭 잘 써주고, 
 views.py 에서 request.FILE['images'] 로 잘 가져오기. 
+
+--> request.FILES.get('images') 로 해야 MultiDicKeyError 안남. 
+꼭 template의 form 에 `enctype=multipart/form-data` 넣어 줘야 이미지가 업로드 됨. 
 
 cd /etc/nginx/sites-available/mysite 에서
 
