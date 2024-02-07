@@ -4,13 +4,6 @@ Welcome to the Scoop-A-Dive wiki!
 
 - Django (Python)
 
-## Happy Buddies
-
-happy_buddies의 template에서  
-pairUpBuddies 함수 안의  
-newStudentKisu 변수를 해당 연도의 신입생 기수로 값을 넣을 것.  
-예) 2024년이면 신입생의 기수가 40기 이니, `newStudentKisu = 40;` 
-
 ## Study
 
 #### Materials
@@ -29,6 +22,14 @@ newStudentKisu 변수를 해당 연도의 신입생 기수로 값을 넣을 것.
 [[Nginx] 웹 서버 Nginx 에 대해서...](https://hyeo-noo.tistory.com/205)
 
 처음에 python startproject 를 통해 프로젝트를 만들고, 다음에 깃허브에서 클론 받아서 진행할 때는 python startproject로 진행하는 경우가 아니기 때문에 위와 같은 에러가 뜬다. 그래서 터미널에서 `python manage.py runserver`로 서버를 껐다 켰다 하기로 했음. 가상환경을 activate 하는 것을 잊지 말 것(venvs에서 activate 할 때 맥은 `source activate` 명령어를 통해야 함).
+
+## Happy Buddies
+
+happy_buddies의 template에서  
+pairUpBuddies 함수 안의  
+newStudentKisu 변수를 해당 연도의 신입생 기수로 값을 넣을 것.  
+예) 2024년이면 신입생의 기수가 40기 이니, `newStudentKisu = 40;` 
+
 
 ## API
 
