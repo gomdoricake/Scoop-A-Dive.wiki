@@ -44,7 +44,7 @@ newStudentKisu 변수를 해당 연도의 신입생 기수로 값을 넣을 것.
 [SERVICE KEY IS NOT REGISTERED ERROR](https://ohonghonghong.tistory.com/entry/%EA%B3%B5%EA%B3%B5%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B6%84%EC%84%9D-%EA%B3%B5%EA%B3%B5%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B6%84%EC%84%9D-%EC%97%90%EB%9F%AC-%ED%95%B4%EA%B2%B0-api-%ED%98%B8%EC%B6%9C%EC%97%90%EB%9F%AC-%ED%95%B4%EA%B2%B0)
 인코딩, 디코딩 다 해봐도 안됨(대학 전공 API 가져올 때).
 
-#### Server
+## Server
 
 * Gunicorn 실행
 
@@ -67,7 +67,7 @@ kill -9 PID   # PID에 프로세스 아이디 입력하여 종료
 
 서버에서 코드 고쳤을 때, `sudo systemctl restart mysite.service` 
 
-### Media and Static
+## Media and Static
 
 MEDIA_ROOT = '/home/ubuntu/...' 경로 잘 맞춰주기. 
 STATIC_ROOT 도 마찬가지. 
