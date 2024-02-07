@@ -4,6 +4,13 @@ Welcome to the Scoop-A-Dive wiki!
 
 - Django (Python)
 
+## Happy Buddies
+
+happy_buddies의 template에서
+pairUpBuddies 함수 안의
+newStudentKisu 변수를 해당 연도의 신입생 기수로 값을 넣을 것.
+예) 2024년이면 신입생의 기수가 40기 이니, `newStudentKisu = 40;` 
+
 ## Study
 
 #### Materials
