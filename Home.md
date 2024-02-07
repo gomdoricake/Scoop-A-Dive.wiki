@@ -69,6 +69,16 @@ STATIC_ROOT 도 마찬가지.
 template 에서 enctype="multipart/form-data" 꼭 잘 써주고, 
 views.py 에서 request.FILE['images'] 로 잘 가져오기. 
 
+cd /etc/nginx/sites-available/mysite 에서
+
+```C
+location /media {
+        alias /home/ubuntu/projects/mysite/scoopadive/media/;
+        try_files $uri $uri/ =404;
+        autoindex on;
+}
+```
+추가 잘 해주기. 
 
 
 ## Branches
